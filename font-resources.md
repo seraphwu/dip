@@ -1,3 +1,5 @@
+本文更新日期 2026/12/02
+
 ## 目錄
 
 - [字體資源](#字體資源)
@@ -44,7 +46,7 @@
 |Oradano 明朝|[連結](https://www.asahi-net.or.jp/~sd5a-ucd/freefonts/Oradano-Mincho/)|日文字體||⭕|
 |Hina 明朝|[連結](https://github.com/satsuyako/Hina-Mincho)|日文字體||⭕|
 |霞鶩緻宋|[連結](https://github.com/lxgw/LxgwZhiSong)||||
-|匯文明朝體|[連結](https://zhuanlan.zhihu.com/p/12669052378)|![Google Drive](https://api.iconify.design/logos/google-drive.svg)|||
+|匯文明朝體|[連結](https://zhuanlan.zhihu.com/p/12669052378)|[![Google Drive](https://api.iconify.design/logos/google-drive.svg)](https://drive.google.com/drive/folders/1uk6fLzn8ZD0MeHSv78cFbQo4cclkOuly)|||
 |匯文明朝體符號修正版|[連結](https://github.com/bosswnx/huiwenmincho-improved/releases)|將標點符號更改成全型|||
 |裝甲明朝體 |~~[連結](http://flopdesign.com/blog/font/5228/)~~|(原開發者網站已關閉，[點此下載](https://raw.githubusercontent.com/seraphwu/dip/main/SoukouMincho.ttf))||⭕|
 |源界明朝體 |~~[連結](https://flopdesign.com/blog/font/5146/)~~|(原開發者網站已關閉，[點此下載](https://raw.githubusercontent.com/seraphwu/dip/main/genkai-mincho.ttf))||⭕|
@@ -55,7 +57,6 @@
 |教育部國字標準字體字形檔宋體 |[連結](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=48)||||
 
 [目錄](#目錄)
-
 
 ### 非襯線字體
 
@@ -87,8 +88,8 @@
 |霞鶩文楷|[連結](https://github.com/lxgw/LxgwWenKai)|基於 Klee One|||
 |全字庫正楷體|[連結](https://data.gov.tw/dataset/5961)||||
 |教育部國字標準字體字形檔楷書 |[連結](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=47)||||
-
-
+|Zev Hei TC 宙黑體|[連結](https://github.com/chiron-fonts/zev-hei-tc)||||
+|Skel Sans 骨黑體|[連結](https://github.com/pacpapapa/skel-sans)||||
 
 ### 圓體字體
 
@@ -130,6 +131,6 @@
 |---|---|---|---|:--:|
 |一點顏|[連結](https://founder.acgvlyric.org/iu/doku.php/%E9%80%A0%E5%AD%97:%E9%96%8B%E6%BA%90%E5%AD%97%E5%9E%8B_i.%E9%A1%8F%E9%AB%94)||||
 |齊伋體|[連結](https://github.com/LingDong-/qiji-font)||||
-|京華老宋體|[連結](https://zhuanlan.zhihu.com/p/677725322)|[Goodle Drive](https://drive.google.com/file/d/1WQu8_LaS5JRn9Fd03cxWpT4LA9H9HC7T/view?usp=sharing)|||
+|京華老宋體|[連結](https://zhuanlan.zhihu.com/p/677725322)|[Goodle Drive](https://drive.google.com/file/d/1WQu8_LaS5JRn9Fd03cxWpT4LA9H9HC7T/view)|||
 |教育部國字標準字體字形檔 隸書|[連結](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=49)||||
 |字嶼雲遊手書|[連結](https://fontprime.com/font-detail/180.html)||||

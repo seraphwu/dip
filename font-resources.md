@@ -56,6 +56,7 @@
 | B2 花園                   | [連結 <sup>↗</sup>](https://github.com/max32002/max-hana)                                                    | 花園明朝改製字體                                                                                                                                       |     |  ⭕   |
 | 全字庫宋體                   | [連結 <sup>↗</sup>](https://data.gov.tw/dataset/5961)                                                        |                                                                                                                                                |     |      |
 | 教育部國字標準字體字形檔宋體          | [連結 <sup>↗</sup>](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=48) |                                                                                                                                                |     |      |
+| 流線形 | [連結 <sup>↗</sup>](https://booth.pm/ja/items/6383865)|                                                                                                                                                |     |      |
 
 [回到目錄](#目錄)
 
@@ -93,7 +94,7 @@
 | 教育部國字標準字體字形檔楷書         | [連結 <sup>↗</sup>](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=47) |                                                                                                                                                |     |      |
 | Zev Hei TC 宙黑體         | [連結 <sup>↗</sup>](https://github.com/chiron-fonts/zev-hei-tc)                                              |                                                                                                                                                |     |      |
 | Skel Sans 骨黑體          | [連結 <sup>↗</sup>](https://github.com/pacpapapa/skel-sans)                                                  |                                                                                                                                                |     |      |
-| # 寒蝉德黑|[連結 <sup>↗</sup>](https://github.com/Warren2060/ChillDIN-ChillDINGothic)|                                                                                                                                                |     |      |
+| 寒蝉德黑|[連結 <sup>↗</sup>](https://github.com/Warren2060/ChillDIN-ChillDINGothic)|                                                                                                                                                |     |      |
 
 [回到目錄](#目錄)
 
@@ -134,6 +135,7 @@
 |こども丸ゴシック細め|[連結 <sup>↗</sup>](https://typingart.net/?p=51)|||⭕|
 |悠哉字體|[連結 <sup>↗</sup>](https://github.com/lxgw/yozai-font/)||||
 |一點鋼筆鶴體|[連結 <sup>↗</sup>](https://founder.acgvlyric.org/iu/doku.php/%E9%80%A0%E5%AD%97:%E9%96%8B%E6%BA%90%E5%AD%97%E5%9E%8B_i.%E9%8B%BC%E7%AD%86%E9%B6%B4%E9%AB%94)||||
+|曉聲通秋茄體|[連結 <sup>↗</sup>](https://github.com/jeffreyxuan/toneoz-font-tsuipita)||||
 
 [回到目錄](#目錄)
 

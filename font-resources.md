@@ -1,5 +1,6 @@
 本文更新日期 2026/12/02
 
+
 ## 目錄
 
 - [字體資源](#字體資源)
@@ -17,7 +18,7 @@
 ## 歐文字體
 
 - [D-DIN PRO](https://github.com/CyberFei/D-DIN-PRO)
-- [D-DIN font by Datto](https://github.com/amcchord/datto-d-din)
+- [D-DIN font by Datto](https://github.com/amcchord/datto-d-din);↗
 
 [回到目錄](#目錄)
 
@@ -27,69 +28,72 @@
 
 ### 襯線字體
 
-|字體名稱　　　　　　　　　　|連結|備註　　　　　　　　　　　　　　　|必裝|日文字體|
-|---|---|---|:--:|:--:|
-|Noto Serif CJK MEGA OTC|[連結](https://github.com/notofonts/noto-cjk)|[Noto Serif CJK Super OTC](https://github.com/googlefonts/noto-cjk/releases/download/Serif2.003/01_NotoSerifCJK.ttc.zip)|✅||
-|夢源宋體 |[連結](https://github.com/Pal3love/dream-han-cjk/)|[完整版](https://github.com/Pal3love/dream-han-cjk/releases/download/dream-3.03-sans-2.005-serif-2.003/DreamHanSerif.zip)|✅||
-|源樣明體 |[連結](https://github.com/ButTaiwan/genyo-font)||✅||
-|源流明體 |[連結](https://github.com/ButTaiwan/genryu-font)||✅||
-|源雲明體 |[連結](https://github.com/ButTaiwan/genwan-font)||✅||
-|しっぽり明朝 |[連結](https://github.com/fontdasu/ShipporiMincho)|||⭕|
-|Zen Antique |[連結](https://fonts.google.com/specimen/Zen+Antique)|||⭕|
-|昭源宋體 |[連結](https://github.com/chiron-fonts/chiron-sung-hk)||||
-|花園明朝 |[連結](https://zh.osdn.net/projects/hanazono-font/)|A為常用字體可能涵蓋很多漢字體|✅|⭕|
-|花園明朝・AFDKO版 |[連結](https://github.com/cjkvi/HanaMinAFDKO)||✅|⭕|
-|一點明朝體 |[連結](https://github.com/ichitenfont/I.Ming)|[一點明朝體網頁字體 ](https://github.com/ichitenfont/I.MingWebfont)|✅||
-|IPAex明朝 |[連結](https://moji.or.jp/ipafont/ipaex00401/)|||⭕|
-|こころ明朝体|[連結](https://typingart.net/?p=46)|日文字體||⭕|
-|はんなり明朝|[連結](https://typingart.net/?p=44)|日文字體||⭕|
-|Oradano 明朝|[連結](https://www.asahi-net.or.jp/~sd5a-ucd/freefonts/Oradano-Mincho/)|日文字體||⭕|
-|Hina 明朝|[連結](https://github.com/satsuyako/Hina-Mincho)|日文字體||⭕|
-|霞鶩緻宋|[連結](https://github.com/lxgw/LxgwZhiSong)||||
-|匯文明朝體|[連結](https://zhuanlan.zhihu.com/p/12669052378)|[![Google Drive](https://api.iconify.design/logos/google-drive.svg)](https://drive.google.com/drive/folders/1uk6fLzn8ZD0MeHSv78cFbQo4cclkOuly)|||
-|匯文明朝體符號修正版|[連結](https://github.com/bosswnx/huiwenmincho-improved/releases)|將標點符號更改成全型|||
-|裝甲明朝體 |~~[連結](http://flopdesign.com/blog/font/5228/)~~|(原開發者網站已關閉，[點此下載](https://raw.githubusercontent.com/seraphwu/dip/main/SoukouMincho.ttf))||⭕|
-|源界明朝體 |~~[連結](https://flopdesign.com/blog/font/5146/)~~|(原開發者網站已關閉，[點此下載](https://raw.githubusercontent.com/seraphwu/dip/main/genkai-mincho.ttf))||⭕|
-|瀞ノグリッチ明朝 |[連結](https://github.com/amazusa/ToronoGlitch)|加入故障雜訊效果||⭕|
-|焰明朝|[連結](https://fontgraphic.jp/download/fg-homura/)|||⭕|
-|B2 花園|[連結](https://github.com/max32002/max-hana)|花園明朝改製字體||⭕|
-|全字庫宋體 |[連結](https://data.gov.tw/dataset/5961)||||
-|教育部國字標準字體字形檔宋體 |[連結](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=48)||||
+| 字體名稱　　　　　　　　　　          | 連結                                                                                            | 備註　　　　　　　　　　　　　　　                                                                                                                              | 必裝  | 日文字體 |
+| ----------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | :-: | :--: |
+| Noto Serif CJK MEGA OTC | [連結](https://github.com/notofonts/noto-cjk)                                                   | [Noto Serif CJK Super OTC](https://github.com/googlefonts/noto-cjk/releases/download/Serif2.003/01_NotoSerifCJK.ttc.zip)                       |  ✅  |      |
+| 夢源宋體                    | [連結](https://github.com/Pal3love/dream-han-cjk/)                                              | [完整版](https://github.com/Pal3love/dream-han-cjk/releases/download/dream-3.03-sans-2.005-serif-2.003/DreamHanSerif.zip)                         |  ✅  |      |
+| 源樣明體                    | [連結](https://github.com/ButTaiwan/genyo-font)                                                 |                                                                                                                                                |  ✅  |      |
+| 源流明體                    | [連結](https://github.com/ButTaiwan/genryu-font)                                                |                                                                                                                                                |  ✅  |      |
+| 源雲明體                    | [連結](https://github.com/ButTaiwan/genwan-font)                                                |                                                                                                                                                |  ✅  |      |
+| しっぽり明朝                  | [連結](https://github.com/fontdasu/ShipporiMincho)                                              |                                                                                                                                                |     |  ⭕   |
+| Zen Antique             | [連結](https://fonts.google.com/specimen/Zen+Antique)                                           |                                                                                                                                                |     |  ⭕   |
+| 昭源宋體                    | [連結](https://github.com/chiron-fonts/chiron-sung-hk)                                          |                                                                                                                                                |     |      |
+| 花園明朝                    | [連結](https://zh.osdn.net/projects/hanazono-font/)                                             | A為常用字體可能涵蓋很多漢字體                                                                                                                                |  ✅  |  ⭕   |
+| 花園明朝・AFDKO版             | [連結](https://github.com/cjkvi/HanaMinAFDKO)                                                   |                                                                                                                                                |  ✅  |  ⭕   |
+| 一點明朝體                   | [連結](https://github.com/ichitenfont/I.Ming)                                                   | [一點明朝體網頁字體 ](https://github.com/ichitenfont/I.MingWebfont)                                                                                     |  ✅  |      |
+| IPAex明朝                 | [連結](https://moji.or.jp/ipafont/ipaex00401/)                                                  |                                                                                                                                                |     |  ⭕   |
+| こころ明朝体                  | [連結](https://typingart.net/?p=46)                                                             | 日文字體                                                                                                                                           |     |  ⭕   |
+| はんなり明朝                  | [連結](https://typingart.net/?p=44)                                                             | 日文字體                                                                                                                                           |     |  ⭕   |
+| Oradano 明朝              | [連結](https://www.asahi-net.or.jp/~sd5a-ucd/freefonts/Oradano-Mincho/)                         | 日文字體                                                                                                                                           |     |  ⭕   |
+| Hina 明朝                 | [連結](https://github.com/satsuyako/Hina-Mincho)                                                | 日文字體                                                                                                                                           |     |  ⭕   |
+| 霞鶩緻宋                    | [連結](https://github.com/lxgw/LxgwZhiSong)                                                     |                                                                                                                                                |     |      |
+| 匯文仿宋                   | [連結](https://zhuanlan.zhihu.com/p/12669052378)                                                | [![Google Drive](https://api.iconify.design/logos/google-drive.svg)](https://drive.google.com/drive/folders/1uk6fLzn8ZD0MeHSv78cFbQo4cclkOuly) |     |      |
+| 匯文明朝GBK                   | [連結](https://zhuanlan.zhihu.com/p/12669052378)                                                | [![Google Drive](https://api.iconify.design/logos/google-drive.svg)](https://drive.google.com/drive/folders/1uk6fLzn8ZD0MeHSv78cFbQo4cclkOuly) |     |      |
+| 匯文明朝體符號修正版              | [連結](https://github.com/bosswnx/huiwenmincho-improved/releases)                               | 將標點符號更改成全型                                                                                                                                     |     |      |
+| 裝甲明朝體                   | ~~[連結](http://flopdesign.com/blog/font/5228/)~~                                               | (原開發者網站已關閉，[點此下載](https://raw.githubusercontent.com/seraphwu/dip/main/SoukouMincho.ttf))                                                       |     |  ⭕   |
+| 源界明朝體                   | ~~[連結](https://flopdesign.com/blog/font/5146/)~~                                              | (原開發者網站已關閉，[點此下載](https://raw.githubusercontent.com/seraphwu/dip/main/genkai-mincho.ttf))                                                      |     |  ⭕   |
+| 瀞ノグリッチ明朝                | [連結](https://github.com/amazusa/ToronoGlitch)                                                 | 加入故障雜訊效果                                                                                                                                       |     |  ⭕   |
+| 焰明朝                     | [連結](https://fontgraphic.jp/download/fg-homura/)                                              |                                                                                                                                                |     |  ⭕   |
+| B2 花園                   | [連結](https://github.com/max32002/max-hana)                                                    | 花園明朝改製字體                                                                                                                                       |     |  ⭕   |
+| 全字庫宋體                   | [連結](https://data.gov.tw/dataset/5961)                                                        |                                                                                                                                                |     |      |
+| 教育部國字標準字體字形檔宋體          | [連結](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=48) |                                                                                                                                                |     |      |
 
 [目錄](#目錄)
 
 ### 非襯線字體
 
-|字體名稱　　　　　　　　　　|連結|備註　　　　　　　　　　　　　　　|必裝|日文字體|
-|---|---|---|---|:--:|
-|Noto Sans CJK MEGA OTC|[連結](https://github.com/notofonts/noto-cjk)|[Noto Sans CJK Super OTC](https://github.com/notofonts/noto-cjk/releases/download/Sans2.004/00_NotoSansCJK.ttc.zip)|✅||
-|夢源黑體|[連結](https://github.com/Pal3love/dream-han-cjk/)|[完整版](https://github.com/Pal3love/dream-han-cjk/releases/download/dream-3.03-sans-2.005-serif-2.003/DreamHanSans.zip)|✅||
-|源樣黑體|[連結](https://github.com/ButTaiwan/genyog-font)||✅||
-|源石黑體|[連結](https://github.com/ButTaiwan/genseki-font)||✅||
-|台北黑體|[連結](https://sites.google.com/view/jtfoundry/)||✅||
-|IBM Plex Sans TC|[連結](https://github.com/IBM/plex/tree/master/packages/plex-sans-tc)||✅||
-|LINE Seed TW|[連結](https://seed.line.me/index_tw.html)||✅||
-|しっぽりアンチック|[連結](https://github.com/fontdasu/ShipporiAntique)|||⭕|
-|昭源黑體|[連結](https://github.com/chiron-fonts/chiron-hei-hk)||||
-|瀞ノグリッチ黒体|[連結](https://github.com/amazusa/ToronoGlitch)|加入故障雜訊效果||⭕|
-|饅頭黑體|[連結](https://github.com/mant0u0/MantouSans)||✅||
-|秋空黑體|[連結](https://github.com/ChiuMing-Neko/ChiuKongGothic)||||
-|白源 (はくげん／HackGen)|[連結](https://github.com/yuru7/HackGen/) |||⭕|
-|源真ゴシック|[連結](http://jikasei.me/font/genshin/) |||⭕|
-|芫荽|[連結](https://github.com/ButTaiwan/iansui)|基於 Klee One|✅||
-|未來熒黑|[連結](https://github.com/welai/glow-sans)||||
-|更紗黑體|[連結](https://github.com/be5invis/Sarasa-Gothic)||||
-|IPAexゴシック|[連結](https://moji.or.jp/ipafont/ipaex00401/)|||⭕|
-|M+Fonts|[連結](https://mplusfonts.github.io/)|||⭕|
-|Klee One|[連結](https://github.com/fontworks-fonts/Klee)|||⭕|
-|糸 FONT|[連結](https://font.websozai.jp/line-font2-mihon.html)|極細||⭕|
-|小杉|[連結](https://fonts.google.com/specimen/Kosugi)|||⭕|
-|霞鶩晰黑|[連結](https://github.com/lxgw/LxgwXiHei)||||
-|霞鶩文楷|[連結](https://github.com/lxgw/LxgwWenKai)|基於 Klee One|||
-|全字庫正楷體|[連結](https://data.gov.tw/dataset/5961)||||
-|教育部國字標準字體字形檔楷書 |[連結](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=47)||||
-|Zev Hei TC 宙黑體|[連結](https://github.com/chiron-fonts/zev-hei-tc)||||
-|Skel Sans 骨黑體|[連結](https://github.com/pacpapapa/skel-sans)||||
+| 字體名稱　　　　　　　　　　         | 連結                                                                                            | 備註　　　　　　　　　　　　　　　                                                                                                                              | 必裝  | 日文字體 |
+| ---------------------- | --------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | --- | :--: |
+| Noto Sans CJK MEGA OTC | [連結](https://github.com/notofonts/noto-cjk)                                                   | [Noto Sans CJK Super OTC](https://github.com/notofonts/noto-cjk/releases/download/Sans2.004/00_NotoSansCJK.ttc.zip)                            | ✅   |      |
+| 夢源黑體                   | [連結](https://github.com/Pal3love/dream-han-cjk/)                                              | [完整版](https://github.com/Pal3love/dream-han-cjk/releases/download/dream-3.03-sans-2.005-serif-2.003/DreamHanSans.zip)                          | ✅   |      |
+| 源樣黑體                   | [連結](https://github.com/ButTaiwan/genyog-font)                                                |                                                                                                                                                | ✅   |      |
+| 源石黑體                   | [連結](https://github.com/ButTaiwan/genseki-font)                                               |                                                                                                                                                | ✅   |      |
+| 台北黑體                   | [連結](https://sites.google.com/view/jtfoundry/)                                                |                                                                                                                                                | ✅   |      |
+| IBM Plex Sans TC       | [連結](https://github.com/IBM/plex/tree/master/packages/plex-sans-tc)                           |                                                                                                                                                | ✅   |      |
+| LINE Seed TW           | [連結](https://seed.line.me/index_tw.html)                                                      |                                                                                                                                                | ✅   |      |
+| しっぽりアンチック              | [連結](https://github.com/fontdasu/ShipporiAntique)                                             |                                                                                                                                                |     |  ⭕   |
+| 昭源黑體                   | [連結](https://github.com/chiron-fonts/chiron-hei-hk)                                           |                                                                                                                                                |     |      |
+| 瀞ノグリッチ黒体               | [連結](https://github.com/amazusa/ToronoGlitch)                                                 | 加入故障雜訊效果                                                                                                                                       |     |  ⭕   |
+| 饅頭黑體                   | [連結](https://github.com/mant0u0/MantouSans)                                                   |                                                                                                                                                | ✅   |      |
+| 秋空黑體                   | [連結](https://github.com/ChiuMing-Neko/ChiuKongGothic)                                         |                                                                                                                                                |     |      |
+| 白源 (はくげん／HackGen)      | [連結](https://github.com/yuru7/HackGen/)                                                       |                                                                                                                                                |     |  ⭕   |
+| 源真ゴシック                 | [連結](http://jikasei.me/font/genshin/)                                                         |                                                                                                                                                |     |  ⭕   |
+| 芫荽                     | [連結](https://github.com/ButTaiwan/iansui)                                                     | 基於 Klee One                                                                                                                                    | ✅   |      |
+| 未來熒黑                   | [連結](https://github.com/welai/glow-sans)                                                      |                                                                                                                                                |     |      |
+| 更紗黑體                   | [連結](https://github.com/be5invis/Sarasa-Gothic)                                               |                                                                                                                                                |     |      |
+| IPAexゴシック              | [連結](https://moji.or.jp/ipafont/ipaex00401/)                                                  |                                                                                                                                                |     |  ⭕   |
+| M+Fonts                | [連結](https://mplusfonts.github.io/)                                                           |                                                                                                                                                |     |  ⭕   |
+| Klee One               | [連結](https://github.com/fontworks-fonts/Klee)                                                 |                                                                                                                                                |     |  ⭕   |
+| 糸 FONT                 | [連結](https://font.websozai.jp/line-font2-mihon.html)                                          | 極細                                                                                                                                             |     |  ⭕   |
+| 小杉                     | [連結](https://fonts.google.com/specimen/Kosugi)                                                |                                                                                                                                                |     |  ⭕   |
+| 霞鶩晰黑                   | [連結](https://github.com/lxgw/LxgwXiHei)                                                       |                                                                                                                                                |     |      |
+| 霞鶩文楷                   | [連結](https://github.com/lxgw/LxgwWenKai)                                                      | 基於 Klee One                                                                                                                                    |     |      |
+| 匯文正楷                   | [連結](https://zhuanlan.zhihu.com/p/12669052378)                                                | [![Google Drive](https://api.iconify.design/logos/google-drive.svg)](https://drive.google.com/drive/folders/1uk6fLzn8ZD0MeHSv78cFbQo4cclkOuly) |     |      |
+| 匯文港黑                   | [連結](https://zhuanlan.zhihu.com/p/12669052378)                                                | [![Google Drive](https://api.iconify.design/logos/google-drive.svg)](https://drive.google.com/drive/folders/1uk6fLzn8ZD0MeHSv78cFbQo4cclkOuly) |     |      |
+| 全字庫正楷體                 | [連結](https://data.gov.tw/dataset/5961)                                                        |                                                                                                                                                |     |      |
+| 教育部國字標準字體字形檔楷書         | [連結](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=47) |                                                                                                                                                |     |      |
+| Zev Hei TC 宙黑體         | [連結](https://github.com/chiron-fonts/zev-hei-tc)                                              |                                                                                                                                                |     |      |
+| Skel Sans 骨黑體          | [連結](https://github.com/pacpapapa/skel-sans)                                                  |                                                                                                                                                |     |      |
 
 ### 圓體字體
 

@@ -14,6 +14,11 @@
 
 ## 歐文字體
 
+- [D-DIN PRO](https://github.com/CyberFei/D-DIN-PRO)
+- [D-DIN font by Datto](https://github.com/amcchord/datto-d-din)
+
+[回到目錄](#目錄)
+
 ## CJK 字體
 
 有的日文字體，有支援漢字但**可能缺字**

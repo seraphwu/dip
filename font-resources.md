@@ -1,3 +1,10 @@
+<style>
+a[href^="http"]::after {
+  content: " ↗";
+  font-size: 0.8em;
+  vertical-align: super;
+}
+</style>
 本文更新日期 2026/12/02
 
 # 字體資源

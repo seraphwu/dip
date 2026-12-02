@@ -56,7 +56,7 @@
 | B2 花園                   | [連結 <sup>↗</sup>](https://github.com/max32002/max-hana)                                                    | 花園明朝改製字體                                                                                                                                       |     |  ⭕   |
 | 全字庫宋體                   | [連結 <sup>↗</sup>](https://data.gov.tw/dataset/5961)                                                        |                                                                                                                                                |     |      |
 | 教育部國字標準字體字形檔宋體          | [連結 <sup>↗</sup>](https://language.moe.gov.tw/result.aspx?classify_sn=23&subclassify_sn=436&content_sn=48) |                                                                                                                                                |     |      |
-| 流線形 | [連結 <sup>↗</sup>](https://booth.pm/ja/items/6383865)|                                                                                                                                                |     |      |
+| 流線形 | [連結 <sup>↗</sup>](https://booth.pm/ja/items/6383865)|                                                                                                                                                |     |  ⭕   |
 
 [回到目錄](#目錄)
 
